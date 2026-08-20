@@ -1,5 +1,7 @@
 # PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation
 
+[Project Page](https://iapple233.github.io/PhysAgent/) | [Paper](https://arxiv.org/abs/2607.16355)
+
 ## About
 
 PhysAgent is a reflective agent framework for physics-grounded video generation.
