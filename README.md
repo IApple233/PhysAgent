@@ -1,6 +1,39 @@
-# PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation
+<div align="center">
 
-[Project Page](https://iapple233.github.io/PhysAgent/) | [Paper](https://arxiv.org/abs/2607.16355)
+<h1>PhysAgent</h1>
+<h3>PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation</h3>
+
+<p><strong>🎉 Accepted to AAAI 2027</strong></p>
+
+<p>
+  <a href="https://github.com/IApple233"><strong>Qirui Li</strong></a><sup>1</sup>,
+  Jinkun Hao<sup>1</sup>,
+  Ran Yi<sup>1*</sup>,
+  Yibo Li<sup>1</sup>,
+  Paul L. Rosin<sup>2</sup>,
+  Yu-Kun Lai<sup>2</sup>
+  <br>
+  <sub><sup>1</sup>Shanghai Jiao Tong University &nbsp;&nbsp; <sup>2</sup>Cardiff University &nbsp;&nbsp; <sup>*</sup>Corresponding Author</sub>
+</p>
+
+<p>
+  <a href="https://arxiv.org/abs/2607.16355"><img src="assets/icons/paper.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Paper (arXiv)</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://iapple233.github.io/PhysAgent/"><img src="assets/icons/page.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Project Page</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/IApple233/PhysAgent"><img src="assets/icons/code.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<strong>Code</strong></a>
+</p>
+
+<img src="assets/teaser.jpg" width="100%" alt="PhysAgent Teaser">
+
+<p><em>Given a single input image and a physical event prompt, PhysAgent iteratively diagnoses reconstruction and simulation failures to synthesize videos satisfying fine-grained physical requirements.</em></p>
+
+</div>
+
+## News
+
+- **[2026]** 🎉 **PhysAgent** has been accepted to **AAAI 2027**!
+- **[2026-07]** Released the [arXiv paper](https://arxiv.org/abs/2607.16355), [Project Page](https://iapple233.github.io/PhysAgent/), and single-case simulation pipeline.
 
 ## About
 
@@ -266,3 +299,18 @@ python scripts/run_examples.py \
 
 The API key is not stored in code. Pass it explicitly with `--api_key` whenever
 the agent is used.
+
+## Citation
+
+```bibtex
+@inproceedings{li2027physagent,
+  title={PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation},
+  author={Li, Qirui and Hao, Jinkun and Yi, Ran and Li, Yibo and Rosin, Paul L. and Lai, Yu-Kun},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+  year={2027}
+}
+```
+
+## License
+
+Released under the [CC BY-NC-SA 4.0 License](LICENSE.md).
